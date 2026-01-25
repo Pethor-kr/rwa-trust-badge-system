@@ -1,0 +1,10 @@
+# secrets
+.env
+
+# generated per-badge JSON (rebuild with scripts/assign_badge.py)
+data/badges/
+
+# python / macOS
+__pycache__/
+*.pyc
+.DS_Store

@@ -1,0 +1,6 @@
+pandas
+web3
+python-dotenv
+dune-client
+streamlit
+plotly

@@ -1,0 +1,623 @@
+[
+	{
+		"inputs": [
+			{
+				"internalType": "string",
+				"name": "typeName",
+				"type": "string"
+			}
+		],
+		"name": "addBadgeType",
+		"outputs": [],
+		"stateMutability": "nonpayable",
+		"type": "function"
+	},
+	{
+		"inputs": [],
+		"stateMutability": "nonpayable",
+		"type": "constructor"
+	},
+	{
+		"inputs": [],
+		"name": "BadgeAlreadyRegistered",
+		"type": "error"
+	},
+	{
+		"inputs": [],
+		"name": "BadgeNotFoundOrRevoked",
+		"type": "error"
+	},
+	{
+		"inputs": [],
+		"name": "BadgeTypeExists",
+		"type": "error"
+	},
+	{
+		"inputs": [],
+		"name": "EmptyArray",
+		"type": "error"
+	},
+	{
+		"inputs": [],
+		"name": "EmptyString",
+		"type": "error"
+	},
+	{
+		"inputs": [],
+		"name": "LengthMismatch",
+		"type": "error"
+	},
+	{
+		"inputs": [],
+		"name": "NotOwner",
+		"type": "error"
+	},
+	{
+		"inputs": [],
+		"name": "UnsupportedBadgeType",
+		"type": "error"
+	},
+	{
+		"inputs": [],
+		"name": "ZeroAddress",
+		"type": "error"
+	},
+	{
+		"inputs": [],
+		"name": "ZeroHash",
+		"type": "error"
+	},
+	{
+		"anonymous": false,
+		"inputs": [
+			{
+				"indexed": true,
+				"internalType": "address",
+				"name": "badgeOwner",
+				"type": "address"
+			},
+			{
+				"indexed": true,
+				"internalType": "bytes32",
+				"name": "typeId",
+				"type": "bytes32"
+			},
+			{
+				"indexed": true,
+				"internalType": "bytes32",
+				"name": "badgeHash",
+				"type": "bytes32"
+			},
+			{
+				"indexed": false,
+				"internalType": "uint256",
+				"name": "timestamp",
+				"type": "uint256"
+			}
+		],
+		"name": "BadgeRegistered",
+		"type": "event"
+	},
+	{
+		"anonymous": false,
+		"inputs": [
+			{
+				"indexed": true,
+				"internalType": "address",
+				"name": "badgeOwner",
+				"type": "address"
+			},
+			{
+				"indexed": true,
+				"internalType": "bytes32",
+				"name": "badgeHash",
+				"type": "bytes32"
+			},
+			{
+				"indexed": false,
+				"internalType": "uint256",
+				"name": "timestamp",
+				"type": "uint256"
+			}
+		],
+		"name": "BadgeRevoked",
+		"type": "event"
+	},
+	{
+		"anonymous": false,
+		"inputs": [
+			{
+				"indexed": true,
+				"internalType": "bytes32",
+				"name": "typeId",
+				"type": "bytes32"
+			},
+			{
+				"indexed": false,
+				"internalType": "string",
+				"name": "typeName",
+				"type": "string"
+			}
+		],
+		"name": "BadgeTypeAdded",
+		"type": "event"
+	},
+	{
+		"inputs": [
+			{
+				"internalType": "address",
+				"name": "badgeOwner",
+				"type": "address"
+			},
+			{
+				"internalType": "string",
+				"name": "badgeType",
+				"type": "string"
+			},
+			{
+				"internalType": "bytes32",
+				"name": "badgeHash",
+				"type": "bytes32"
+			}
+		],
+		"name": "registerBadge",
+		"outputs": [],
+		"stateMutability": "nonpayable",
+		"type": "function"
+	},
+	{
+		"inputs": [
+			{
+				"internalType": "address[]",
+				"name": "badgeOwners",
+				"type": "address[]"
+			},
+			{
+				"internalType": "string[]",
+				"name": "badgeTypes",
+				"type": "string[]"
+			},
+			{
+				"internalType": "bytes32[]",
+				"name": "badgeHashes",
+				"type": "bytes32[]"
+			}
+		],
+		"name": "registerBadgeBatch",
+		"outputs": [],
+		"stateMutability": "nonpayable",
+		"type": "function"
+	},
+	{
+		"inputs": [
+			{
+				"internalType": "address[]",
+				"name": "badgeOwners",
+				"type": "address[]"
+			},
+			{
+				"internalType": "bytes32[]",
+				"name": "typeIds",
+				"type": "bytes32[]"
+			},
+			{
+				"internalType": "bytes32[]",
+				"name": "badgeHashes",
+				"type": "bytes32[]"
+			}
+		],
+		"name": "registerBadgeBatchByTypeId",
+		"outputs": [],
+		"stateMutability": "nonpayable",
+		"type": "function"
+	},
+	{
+		"inputs": [
+			{
+				"internalType": "address",
+				"name": "badgeOwner",
+				"type": "address"
+			},
+			{
+				"internalType": "bytes32",
+				"name": "typeId",
+				"type": "bytes32"
+			},
+			{
+				"internalType": "bytes32",
+				"name": "badgeHash",
+				"type": "bytes32"
+			}
+		],
+		"name": "registerBadgeByTypeId",
+		"outputs": [],
+		"stateMutability": "nonpayable",
+		"type": "function"
+	},
+	{
+		"inputs": [
+			{
+				"internalType": "bytes32",
+				"name": "badgeHash",
+				"type": "bytes32"
+			}
+		],
+		"name": "revokeBadge",
+		"outputs": [],
+		"stateMutability": "nonpayable",
+		"type": "function"
+	},
+	{
+		"inputs": [
+			{
+				"internalType": "address",
+				"name": "newOwner",
+				"type": "address"
+			}
+		],
+		"name": "transferOwnership",
+		"outputs": [],
+		"stateMutability": "nonpayable",
+		"type": "function"
+	},
+	{
+		"inputs": [
+			{
+				"internalType": "bytes32",
+				"name": "",
+				"type": "bytes32"
+			}
+		],
+		"name": "badgeByHash",
+		"outputs": [
+			{
+				"internalType": "address",
+				"name": "badgeOwner",
+				"type": "address"
+			},
+			{
+				"internalType": "bytes32",
+				"name": "typeId",
+				"type": "bytes32"
+			},
+			{
+				"internalType": "uint64",
+				"name": "timestamp",
+				"type": "uint64"
+			},
+			{
+				"internalType": "bool",
+				"name": "isValid",
+				"type": "bool"
+			}
+		],
+		"stateMutability": "view",
+		"type": "function"
+	},
+	{
+		"inputs": [
+			{
+				"internalType": "address",
+				"name": "badgeOwner",
+				"type": "address"
+			}
+		],
+		"name": "getBadgeHashesByOwner",
+		"outputs": [
+			{
+				"internalType": "bytes32[]",
+				"name": "",
+				"type": "bytes32[]"
+			}
+		],
+		"stateMutability": "view",
+		"type": "function"
+	},
+	{
+		"inputs": [
+			{
+				"internalType": "bytes32",
+				"name": "badgeHash",
+				"type": "bytes32"
+			}
+		],
+		"name": "getBadgeInfo",
+		"outputs": [
+			{
+				"internalType": "address",
+				"name": "badgeOwner",
+				"type": "address"
+			},
+			{
+				"internalType": "string",
+				"name": "badgeType",
+				"type": "string"
+			},
+			{
+				"internalType": "uint256",
+				"name": "timestamp",
+				"type": "uint256"
+			},
+			{
+				"internalType": "bool",
+				"name": "isValid",
+				"type": "bool"
+			}
+		],
+		"stateMutability": "view",
+		"type": "function"
+	},
+	{
+		"inputs": [
+			{
+				"internalType": "bytes32",
+				"name": "badgeHash",
+				"type": "bytes32"
+			}
+		],
+		"name": "getBadgeMeta",
+		"outputs": [
+			{
+				"components": [
+					{
+						"internalType": "address",
+						"name": "badgeOwner",
+						"type": "address"
+					},
+					{
+						"internalType": "bytes32",
+						"name": "typeId",
+						"type": "bytes32"
+					},
+					{
+						"internalType": "uint64",
+						"name": "timestamp",
+						"type": "uint64"
+					},
+					{
+						"internalType": "bool",
+						"name": "isValid",
+						"type": "bool"
+					}
+				],
+				"internalType": "struct RwaBadgeRegistry_Improved.BadgeMeta",
+				"name": "",
+				"type": "tuple"
+			}
+		],
+		"stateMutability": "view",
+		"type": "function"
+	},
+	{
+		"inputs": [],
+		"name": "getSupportedBadgeTypes",
+		"outputs": [
+			{
+				"internalType": "string[]",
+				"name": "",
+				"type": "string[]"
+			}
+		],
+		"stateMutability": "view",
+		"type": "function"
+	},
+	{
+		"inputs": [],
+		"name": "getSystemStats",
+		"outputs": [
+			{
+				"internalType": "uint256",
+				"name": "_totalBadges",
+				"type": "uint256"
+			},
+			{
+				"internalType": "uint256",
+				"name": "_totalHolders",
+				"type": "uint256"
+			},
+			{
+				"internalType": "uint256",
+				"name": "_supportedTypes",
+				"type": "uint256"
+			}
+		],
+		"stateMutability": "view",
+		"type": "function"
+	},
+	{
+		"inputs": [
+			{
+				"internalType": "string",
+				"name": "typeName",
+				"type": "string"
+			}
+		],
+		"name": "getTypeId",
+		"outputs": [
+			{
+				"internalType": "bytes32",
+				"name": "",
+				"type": "bytes32"
+			}
+		],
+		"stateMutability": "pure",
+		"type": "function"
+	},
+	{
+		"inputs": [
+			{
+				"internalType": "bytes32",
+				"name": "typeId",
+				"type": "bytes32"
+			}
+		],
+		"name": "getTypeName",
+		"outputs": [
+			{
+				"internalType": "string",
+				"name": "",
+				"type": "string"
+			}
+		],
+		"stateMutability": "view",
+		"type": "function"
+	},
+	{
+		"inputs": [
+			{
+				"internalType": "bytes32",
+				"name": "",
+				"type": "bytes32"
+			}
+		],
+		"name": "isSupportedTypeId",
+		"outputs": [
+			{
+				"internalType": "bool",
+				"name": "",
+				"type": "bool"
+			}
+		],
+		"stateMutability": "view",
+		"type": "function"
+	},
+	{
+		"inputs": [
+			{
+				"internalType": "string",
+				"name": "typeName",
+				"type": "string"
+			}
+		],
+		"name": "isTypeSupported",
+		"outputs": [
+			{
+				"internalType": "bool",
+				"name": "",
+				"type": "bool"
+			}
+		],
+		"stateMutability": "view",
+		"type": "function"
+	},
+	{
+		"inputs": [],
+		"name": "owner",
+		"outputs": [
+			{
+				"internalType": "address",
+				"name": "",
+				"type": "address"
+			}
+		],
+		"stateMutability": "view",
+		"type": "function"
+	},
+	{
+		"inputs": [
+			{
+				"internalType": "uint256",
+				"name": "",
+				"type": "uint256"
+			}
+		],
+		"name": "supportedTypeIds",
+		"outputs": [
+			{
+				"internalType": "bytes32",
+				"name": "",
+				"type": "bytes32"
+			}
+		],
+		"stateMutability": "view",
+		"type": "function"
+	},
+	{
+		"inputs": [],
+		"name": "totalBadgeHolders",
+		"outputs": [
+			{
+				"internalType": "uint256",
+				"name": "",
+				"type": "uint256"
+			}
+		],
+		"stateMutability": "view",
+		"type": "function"
+	},
+	{
+		"inputs": [],
+		"name": "totalBadges",
+		"outputs": [
+			{
+				"internalType": "uint256",
+				"name": "",
+				"type": "uint256"
+			}
+		],
+		"stateMutability": "view",
+		"type": "function"
+	},
+	{
+		"inputs": [
+			{
+				"internalType": "bytes32",
+				"name": "",
+				"type": "bytes32"
+			}
+		],
+		"name": "typeIdToString",
+		"outputs": [
+			{
+				"internalType": "string",
+				"name": "",
+				"type": "string"
+			}
+		],
+		"stateMutability": "view",
+		"type": "function"
+	},
+	{
+		"inputs": [
+			{
+				"internalType": "address",
+				"name": "",
+				"type": "address"
+			}
+		],
+		"name": "validBadgeCountByOwner",
+		"outputs": [
+			{
+				"internalType": "uint256",
+				"name": "",
+				"type": "uint256"
+			}
+		],
+		"stateMutability": "view",
+		"type": "function"
+	},
+	{
+		"inputs": [
+			{
+				"internalType": "address",
+				"name": "badgeOwner",
+				"type": "address"
+			},
+			{
+				"internalType": "bytes32",
+				"name": "badgeHash",
+				"type": "bytes32"
+			}
+		],
+		"name": "verifyBadge",
+		"outputs": [
+			{
+				"internalType": "bool",
+				"name": "",
+				"type": "bool"
+			}
+		],
+		"stateMutability": "view",
+		"type": "function"
+	}
+]

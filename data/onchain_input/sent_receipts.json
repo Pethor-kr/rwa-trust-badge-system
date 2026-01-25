@@ -1,0 +1,292 @@
+{
+  "batch_000.json": {
+    "finalStatus": "skipped_all_registered",
+    "count": 50,
+    "skipped": 50,
+    "sent": []
+  },
+  "batch_001.json": {
+    "finalStatus": "skipped_all_registered",
+    "count": 50,
+    "skipped": 50,
+    "sent": []
+  },
+  "batch_002.json": {
+    "finalStatus": "skipped_all_registered",
+    "count": 50,
+    "skipped": 50,
+    "sent": []
+  },
+  "batch_003.json": {
+    "finalStatus": "success",
+    "count": 50,
+    "skipped": 0,
+    "sent": [
+      {
+        "txHash": "f40b48f2fb316ad396a6593075cc5353388d2da64579338fa2ca3b880a51f289",
+        "status": 1,
+        "blockNumber": 9903313,
+        "gasUsed": 6539384,
+        "nonce": 7,
+        "count": 50,
+        "mode": "batch"
+      }
+    ]
+  },
+  "batch_004.json": {
+    "finalStatus": "success",
+    "count": 50,
+    "skipped": 0,
+    "sent": [
+      {
+        "txHash": "4f12d999db26e02efe706bb46bab3bfbc304433b664902a3e54908afeb4b6ac4",
+        "status": 1,
+        "blockNumber": 9903315,
+        "gasUsed": 6583205,
+        "nonce": 8,
+        "count": 50,
+        "mode": "batch"
+      }
+    ]
+  },
+  "batch_005.json": {
+    "finalStatus": "success",
+    "count": 50,
+    "skipped": 0,
+    "sent": [
+      {
+        "txHash": "398baca57df5fbae4518f9803f1f2bd09c4b81bcbe6a9681f012dd92ff4ae2cb",
+        "status": 1,
+        "blockNumber": 9903319,
+        "gasUsed": 6274322,
+        "nonce": 9,
+        "count": 50,
+        "mode": "batch"
+      }
+    ]
+  },
+  "batch_006.json": {
+    "finalStatus": "success",
+    "count": 50,
+    "skipped": 0,
+    "sent": [
+      {
+        "txHash": "5186f340f8093c58547ed750a95171e0f84b52e65307af367b0db42da9758b8d",
+        "status": 1,
+        "blockNumber": 9903323,
+        "gasUsed": 6802386,
+        "nonce": 10,
+        "count": 50,
+        "mode": "batch"
+      }
+    ]
+  },
+  "batch_007.json": {
+    "finalStatus": "success",
+    "count": 50,
+    "skipped": 0,
+    "sent": [
+      {
+        "txHash": "e4292a5008a62c117221ade901861b3f1cb27b8108a51ee6b68657b6a859c192",
+        "status": 1,
+        "blockNumber": 9903327,
+        "gasUsed": 6529700,
+        "nonce": 11,
+        "count": 50,
+        "mode": "batch"
+      }
+    ]
+  },
+  "batch_008.json": {
+    "finalStatus": "success",
+    "count": 50,
+    "skipped": 0,
+    "sent": [
+      {
+        "txHash": "0f264be0d62899653d6b0e5a4534be794814f8e4e926ba7dfee5b3ae2dac808f",
+        "status": 1,
+        "blockNumber": 9903329,
+        "gasUsed": 6593045,
+        "nonce": 12,
+        "count": 50,
+        "mode": "batch"
+      }
+    ]
+  },
+  "batch_009.json": {
+    "finalStatus": "success",
+    "count": 50,
+    "skipped": 0,
+    "sent": [
+      {
+        "txHash": "b922915aea95b62343f8e439bf85753196e44f24d14d28d3a8745bf75e6fba9c",
+        "status": 1,
+        "blockNumber": 9903333,
+        "gasUsed": 6927257,
+        "nonce": 13,
+        "count": 50,
+        "mode": "batch"
+      }
+    ]
+  },
+  "batch_010.json": {
+    "finalStatus": "success",
+    "count": 50,
+    "skipped": 0,
+    "sent": [
+      {
+        "txHash": "9fa7bfb4bfab4f070fca7a4dbfbde5d2b1d7aaff32c36616bfcb1bb32ec98956",
+        "status": 1,
+        "blockNumber": 9903337,
+        "gasUsed": 6881088,
+        "nonce": 14,
+        "count": 50,
+        "mode": "batch"
+      }
+    ]
+  },
+  "batch_011.json": {
+    "finalStatus": "success",
+    "count": 50,
+    "skipped": 0,
+    "sent": [
+      {
+        "txHash": "303bcd54119cc832dbf34b27e5672651c58aa986b16b287da3c7be3820140e81",
+        "status": 1,
+        "blockNumber": 9903340,
+        "gasUsed": 6944433,
+        "nonce": 15,
+        "count": 50,
+        "mode": "batch"
+      }
+    ]
+  },
+  "batch_012.json": {
+    "finalStatus": "success",
+    "count": 50,
+    "skipped": 0,
+    "sent": [
+      {
+        "txHash": "9fa41fb4cec966afff82fbd26407c8e8cc562b4be82ad09a8317f5717973fff5",
+        "status": 1,
+        "blockNumber": 9903344,
+        "gasUsed": 6838799,
+        "nonce": 16,
+        "count": 50,
+        "mode": "batch"
+      }
+    ]
+  },
+  "batch_013.json": {
+    "finalStatus": "success",
+    "count": 50,
+    "skipped": 0,
+    "sent": [
+      {
+        "txHash": "aa761c93bfc988810a87ccb8bd3f3b923bf24897861fca7959c3977cd3c2abcb",
+        "status": 1,
+        "blockNumber": 9903348,
+        "gasUsed": 7055728,
+        "nonce": 17,
+        "count": 50,
+        "mode": "batch"
+      }
+    ]
+  },
+  "batch_014.json": {
+    "finalStatus": "success",
+    "count": 50,
+    "skipped": 0,
+    "sent": [
+      {
+        "txHash": "6e0f1b85953a6ca60076e45d1d996ec8fe1896f6bb01525f2d2fb9cbcff88ddf",
+        "status": 1,
+        "blockNumber": 9903351,
+        "gasUsed": 6936809,
+        "nonce": 18,
+        "count": 50,
+        "mode": "batch"
+      }
+    ]
+  },
+  "batch_015.json": {
+    "finalStatus": "success",
+    "count": 50,
+    "skipped": 0,
+    "sent": [
+      {
+        "txHash": "20c6189c88de6ee0100dcf201258469f1d676a223a596850057634f9929ba596",
+        "status": 1,
+        "blockNumber": 9903355,
+        "gasUsed": 7013535,
+        "nonce": 19,
+        "count": 50,
+        "mode": "batch"
+      }
+    ]
+  },
+  "batch_016.json": {
+    "finalStatus": "success",
+    "count": 50,
+    "skipped": 0,
+    "sent": [
+      {
+        "txHash": "cefa75ea89f3c461f9249a647b29b51b0002b76fe6d7f76629dd570d038b51d5",
+        "status": 1,
+        "blockNumber": 9903359,
+        "gasUsed": 7055704,
+        "nonce": 20,
+        "count": 50,
+        "mode": "batch"
+      }
+    ]
+  },
+  "batch_017.json": {
+    "finalStatus": "success",
+    "count": 50,
+    "skipped": 0,
+    "sent": [
+      {
+        "txHash": "45b9596a347646dd8ea56caf4263ec2f1d9da97000664ee31b2fcd0c20130dc4",
+        "status": 1,
+        "blockNumber": 9903363,
+        "gasUsed": 7023159,
+        "nonce": 21,
+        "count": 50,
+        "mode": "batch"
+      }
+    ]
+  },
+  "batch_018.json": {
+    "finalStatus": "success",
+    "count": 50,
+    "skipped": 0,
+    "sent": [
+      {
+        "txHash": "7593ac5507d210a187196f08930a32b73a6c62e01b4f2ca6b26e77baf0283f81",
+        "status": 1,
+        "blockNumber": 9903367,
+        "gasUsed": 6846363,
+        "nonce": 22,
+        "count": 50,
+        "mode": "batch"
+      }
+    ]
+  },
+  "batch_019.json": {
+    "finalStatus": "success",
+    "count": 16,
+    "skipped": 0,
+    "sent": [
+      {
+        "txHash": "927e75fea256e6fd5387ebeabc7600b855ea61f775017f2e98351baa14d2949f",
+        "status": 1,
+        "blockNumber": 9903369,
+        "gasUsed": 2282872,
+        "nonce": 23,
+        "count": 16,
+        "mode": "batch"
+      }
+    ]
+  }
+}

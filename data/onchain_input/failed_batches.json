@@ -1,0 +1,11 @@
+[
+  {
+    "batch_file": "batch_000.json",
+    "tx_hash": "3da64af0383e89e7108a4cb19f87c07b91b699729e3c5b0689e21d1c2733f1bb",
+    "reason": "tx reverted (status != 1)"
+  },
+  {
+    "batch_file": "batch_001.json",
+    "error": "Web3RPCError(\"{'code': -32000, 'message': 'nonce too low: next nonce 6, tx nonce 5'}\")"
+  }
+]
